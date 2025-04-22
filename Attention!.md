@@ -1,0 +1,2 @@
+Recently, there have been many reports that after updating ComfyUI, the graphical elements of the mxToolkit nodes are not displaying. Please note that the issue is often caused by third-party nodes (such as mixlab) which interfere with the operation of mxToolkit due to incorrect behavior.
+More details can be found here: https://github.com/Smirnov75/ComfyUI-mxToolkit/issues/28#issuecomment-2603091317
